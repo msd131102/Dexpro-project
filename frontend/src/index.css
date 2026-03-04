@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+@theme {
+  --color-primary: #2563EB;
+  --color-dark: #0F172A;
+  --color-section: #1E293B;
+  --color-card: #1E293B;
+  --color-light: #F9FAFB;
+  --color-muted: #94A3B8;
+  --background-image-gradient: linear-gradient(135deg, #2563EB, #1E40AF);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #0F172A;
+  color: #F9FAFB;
+}
+
+* {
+  box-sizing: border-box;
+}
